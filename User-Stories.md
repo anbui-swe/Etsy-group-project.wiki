@@ -54,3 +54,17 @@ There will be one video per listing.
 - Also from the shopping cart, if I decide that I want more of an item, I should have the ability to update the quantity of items I wish to purchase. 
 
 ## Search
+
+The search bar should be easily accessible from any page. Looking at listings may strike inspiration or inspire the customer to add another item to the cart.
+
+Search results should show images and items similar to listing all items. 
+
+- If the user is in a specific location or wants to support industry from a specific location, they should be able to filter items that fit those contraints. 
+
+- If the user is seeking a specific price range due to budget constraints (or lack thereof), they should be able to enter that in
+
+- If the user wants to find the cheapest or most expensive listing for an item, they should be able to sort results according to price
+
+- If the user wants to find the highest-rated items, they should be able to sort by average rating of items
+
+- If the user is looking for the latest items created (trend chasing) they should be able to sort by recency of items listed.
