@@ -12,7 +12,30 @@ Name your shop is where seller can name their shop.
 - Name can be between 4-20 characters.
 - Name should be without any special characters, spaces or accented letters.   
 #### step 3 (stock your shop):
-This is a multistep process. 
+
+If seller doesn't have any listing then this page will show add a listing page, otherwise it will show a grid with all products. 
+
+##### step 3a (list all items)
+This page will have grids. First grid will have add a listing option. Other cards will show existing items. Single card will show product thumbnail and option to copy or delete. 
+##### step 3b (add a listing)
+Seller will be able to add some photos and details of their items. Seller can save this page as a draft and make final changes later. 
+This page has different sections.
+- photos
+First photo will be a thumbnail or preview photo. After that seller can fill rest of the boxed with different photos that they've taken. 
+By dragging and dropping seller will be able to change the order of it's photos. 
+There is an option to adjust thumbnail. 
+-videos
+Here seller will be able to add a video to it's product. 
+There will be one video per listing. 
+-listing details
+
+
+
+
+
+
+
+
 
 
 
