@@ -42,7 +42,15 @@ There will be one video per listing.
 
 
 ## Comments/Reviews
-
+READ reviews
+* As a logged in user, I want to see the product reviews to determine whether I want to buy the product.
+    * When I'm on the home page, I click on a product of interest:
+        * I then get redirected to the product details page
+        * On the product detail page, I see info about the product. When I scroll down I see :
+            * Total reviews ( eg: 98 reviews )
+            * Review for this item
+            * Review for this shop
+            * Each review card has a star rating, the review info, profile photo, date created and a rating of helpfulness.
 ## Shopping Cart
 
 ### As a customer, the shopping cart should be a location that I can see the items that I wish to purchase and make changes to those items.
