@@ -1,6 +1,6 @@
 ## Product Listings
 ### Adding a product
-As a seller I should be able to add a new product to my store so that I can start selling the product on Etsy and earn money. 
+As a seller I should be able to add a new product to my store so that I can start selling the product on Eatsy and earn money. 
 Adding a product is a multistep process. Step 1 and step 2 are for defining a shop and are only applicable if this is first time a product is being listed and seller does not have a shop yet. 
 #### Step 1 (Shop preferences):
 Shop preferences is where seller can give basic description about their shop. 
@@ -44,5 +44,13 @@ There will be one video per listing.
 ## Comments/Reviews
 
 ## Shopping Cart
+
+### As a customer, the shopping cart should be a location that I can see the items that I wish to purchase and make changes to those items.
+
+- If I see an item on Eatsy that I wish to purchase, when I press the button to add it to my cart, my cart should update with at least one of the selected item.
+
+- From my shopping cart, if I decide that I no longer want an item, I should be able to remove individual items from the cart. 
+
+- Also from the shopping cart, if I decide that I want more of an item, I should have the ability to update the quantity of items I wish to purchase. 
 
 ## Search
