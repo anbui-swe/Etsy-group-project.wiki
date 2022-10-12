@@ -12,8 +12,7 @@ Setting up shop is two step process. Step 1 would allow setting up shop preferen
 - Shop country:   Seller should be able to select shop's country. This is a drop down list of countries. 
 - Shop currency:  Seller should be able to select currency for their shop. This is a drop down list of different currencies.
 
-
-## Setup Shop - Name shop:
+## Setup Shop - Name:
 As a seller I should be able to name my shop so that buyers can identify my shop by name. 
 ### Acceptance criteria: 
 Setting up shop is two step process. This is step 2 of setting up shop. 
@@ -31,7 +30,7 @@ As a seller I should be able to see all my listings/products so that I can manag
 - First grid block will show "Add Listing" button/link
 - Other cards will show existing items. Single card will show product thumbnail and option to copy or delete. 
 
-## Stock Shop - Add Listing
+## Stock Shop - Add Item
 As a seller I should be able to add more items so that I can grow my shop. 
 
 ### Acceptance criteria: 
@@ -58,6 +57,24 @@ This page will have different sections.
 - Inventory and pricing:
   - Seller should be able to set price of each item. This is a required field.
   - Seller should be able to set Quantity of each item. This is a required field. 
+
+## Update shop - preferences:
+As a seller I should be able to update my shop's preferences. 
+#### Acceptance criteria
+Seller should be able to update shop language, country and currency. The interface is same as setup shop preferences page. 
+
+## Update shop - Name:
+As a seller I should be able to update my shop's name. 
+#### Acceptance criteria
+Seller should be able to update shop's name. The interface and steps for this would be same as setup shop name story. 
+
+## Update shop - Item details:
+As a seller I should be able to update any item in my shop. 
+#### Acceptance criteria
+Seller should be able to update detail of item. The interface would be same as stock shop add item story. 
+
+
+
 
 
 
