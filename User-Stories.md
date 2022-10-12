@@ -42,7 +42,7 @@ There will be one video per listing.
 
 
 ## Comments/Reviews
-READ reviews
+### READ reviews
 * As a logged in user, I want to see the product reviews to determine whether I want to buy the product.
     * When I'm on the home page, I click on a product of interest:
         * I then get redirected to the product details page
@@ -51,6 +51,14 @@ READ reviews
             * Review for this item
             * Review for this shop
             * Each review card has a star rating, the review info, profile photo, date created and a rating of helpfulness.
+
+### Create reviews
+* As a logged in user, when I go to profile dropdown and click on Purchase and Reviews, I will be redirected to purchases page where I can see all of my purchases and the items ready for me to write a review.
+   * For example: One purchases ready for review 
+   * Scroll down I'll see "Review this item" where I can leave star rating ranges from 1 to 5, and a "Buy this again" button.
+   * When I click on the star rating, there's a modal popup form to Leave a review. Textbox requires at least 5 words. Add a photo is optional
+*After filling in the review form and click Post Your Review and get redirected to either home page or the product page 
+
 ## Shopping Cart
 
 ### As a customer, the shopping cart should be a location that I can see the items that I wish to purchase and make changes to those items.
