@@ -1,32 +1,40 @@
 ## Product Listings
-### Adding a product
-As a seller I should be able to add a new product to my store so that I can start selling the product on Eatsy and earn money.
-Acceptance criteria:
-Adding a product is a multistep process. Step 1 and step 2 are for defining a shop and are only applicable if this is first time a product is being listed and seller does not have a shop yet. 
-#### Step 1 (Shop preferences):
+
+
+
+
+## Setup Shop - Shop preferences:
 As a seller I should be able to set my shop preferences so that I can customize my shop.
-Acceptance criteria:
+
+### Acceptance criteria:
+Setting up shop is two step process. Step 1 would allow setting up shop preferences. In step 1 sellet can 
 - Shop language:  Seller should be able to set shop's language. This is a drop down with list of languages. This will set shop's default language.
 - Shop country:   Seller should be able to select shop's country. This is a drop down list of countries. 
 - Shop currency:  Seller should be able to select currency for their shop. This is a drop down list of different currencies.
-#### Step 2 (Name your shop):
-As a seller I should be able to name my shop. 
-Acceptance criteria: 
+
+
+## Setup Shop - Name shop:
+As a seller I should be able to name my shop so that buyers can identify my shop by name. 
+### Acceptance criteria: 
+Setting up shop is two step process. This is step 2 of setting up shop. 
 - Name can be between 4-20 characters.
 - Name should be without any special characters, spaces or accented letters.   
-#### step 3 (stock your shop):
-As a seller I should be able to see all my listings. 
-Acceptance criteria:
+
+## Stock shop - List products:
+As a seller I should be able to see all my listings/products so that I can manage my inventory . 
+
+### Acceptance criteria:
 - When a seller has only one listing, the seller will be shown a message "Great job on your first listing!". 
 - Seller should be able to add more listings by clicking button at the bottom of the page. 
 - The "add more" button takes the seller to the page showing all current listings of that seller. And a grid with plus icon to add more listings. 
-##### step 3a (list all items)
-As a seller I should be able to see my listings so that I can manage my listings. 
-Acceptance criteria:
-This page will have grids. First grid will have add a listing option. Other cards will show existing items. Single card will show product thumbnail and option to copy or delete. 
-##### step 3b (add a listing)
+- This page will list products in a grid. 
+- First grid block will show "Add Listing" button/link
+- Other cards will show existing items. Single card will show product thumbnail and option to copy or delete. 
+
+## Stock Shop - Add Listing
 As a seller I should be able to add more items so that I can grow my shop. 
-Acceptance criteria: 
+
+### Acceptance criteria: 
 - Seller should be able to add details to each item. Seller can save the draft and make final changes later. 
 This page will have different sections. 
 - Photos:
