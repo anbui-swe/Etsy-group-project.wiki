@@ -1,7 +1,4 @@
-## Product Listings
-
-
-
+## Shop Management
 
 ## Setup Shop - Shop preferences:
 As a seller I should be able to set my shop preferences so that I can customize my shop.
@@ -73,29 +70,11 @@ As a seller I should be able to update any item in my shop.
 #### Acceptance criteria
 Seller should be able to update detail of item. The interface would be same as stock shop add item story. 
 
-
-
-
-
-
-
-     
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## delete item: 
+As a seller I should be able to delete an item so that I can remove items from listing. 
+#### Acceptance criteria: 
+- On listing page there should be a delete link/button on each item. 
+- Seller should be able to delete item from listing. 
 
 ## Comments/Reviews
 ### READ reviews
