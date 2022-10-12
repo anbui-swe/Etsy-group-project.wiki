@@ -1,33 +1,64 @@
 ## Product Listings
 ### Adding a product
 As a seller I should be able to add a new product to my store so that I can start selling the product on Eatsy and earn money. 
+Acceptance criteria:
 Adding a product is a multistep process. Step 1 and step 2 are for defining a shop and are only applicable if this is first time a product is being listed and seller does not have a shop yet. 
 #### Step 1 (Shop preferences):
-Shop preferences is where seller can give basic description about their shop. 
-- Shop language: This is a drop down with list of languages. This will set shop's default language and it cannot be changed once it is saved but it seller may add other languages late. 
-- Shop country: This is a drop down list. Seller can select where their shop is based. 
-- Shop currency: This is where seller can specify currency they'll use price their items.
+As a seller I shouuld be able to set my shop preferences so that I can customize my shop.
+Acceptance criteria:
+- Shop language:  Seller should be able to set shop's language. This is a drop down with list of languages. This will set shop's default language.
+- Shop country:   Seller should be able to select shop's country. This is a drop down list of countries. 
+- Shop currency:  Seller should be able to select currency for their shop. This is a drop down list of different currencies.
 #### Step 2 (Name your shop):
-Name your shop is where seller can name their shop. 
+As a seller I should be able to name my shop. 
+Acceptance cirteria: 
 - Name can be between 4-20 characters.
 - Name should be without any special characters, spaces or accented letters.   
 #### step 3 (stock your shop):
-
-If seller doesn't have any listing then this page will show add a listing page, otherwise it will show a grid with all products. 
-
+As a seller I should be able to see all my listings. 
+Acceptance criteria:
+- When a seller has only one listing, the seller will be shown a message "Great job on your first listing!". 
+- Seller should be able to add more listings by clicking button at the bottom of the page. 
+- The "add more" button takes the seller to the page showing all current listings of that seller. And a grid with plus icon to add more listings. 
 ##### step 3a (list all items)
+As a seller I should be able to see my listings so that I can manage my listings. 
+Acceptance criteria:
 This page will have grids. First grid will have add a listing option. Other cards will show existing items. Single card will show product thumbnail and option to copy or delete. 
 ##### step 3b (add a listing)
-Seller will be able to add some photos and details of their items. Seller can save this page as a draft and make final changes later. 
-This page has different sections.
-- photos
-First photo will be a thumbnail or preview photo. After that seller can fill rest of the boxed with different photos that they've taken. 
-By dragging and dropping seller will be able to change the order of it's photos. 
-There is an option to adjust thumbnail. 
--videos
-Here seller will be able to add a video to it's product. 
-There will be one video per listing. 
--listing details
+As a seller I should be able to add more items so that I can grow my shop. 
+Acceptance criteria: 
+- Seller should be able to add details to each item. Seller can save the draft and make final changes later. 
+This page will have different sections. 
+- Photos:
+  - First photo should be a thumbnail or preview photo. Seller can add more than one photo to each item. Seller should be able to change the order of photos by clicking left or right arrow at the end of photos grid. 
+  - Each photo should have a delete button and add alt text to images features. 
+  - Seller should be able to adjust thumbnail by clicking plus or minus button on it. 
+- Listing details:
+  - Seller should be able to set title of the item. This should be a required filed. 
+  - Seller can set who made it? what is it> and when did you make it detail? It should be dropdown list. 
+  - Seller should be able to add material, primary color, secondary color for the item. These field should also be drop down lists. 
+  - Seller should be able to add length and set it's unit from a drop down list. 
+  - Seller should be able to add width and set it's unit from a drop down list. 
+  - Seller can set yes or no values for recycled. 
+  - Seller should be able to set yes or no for sealable. 
+  - Seller should be able to set theme for it's item. This should also be a drop down list. 
+  - Seller should be able to set renewal options. This should be a radio button with options Automatic or Manual. This should be a required field. 
+  - Seller should be able to set type of the item. This should be a radio button with options physical or digital. This should be a required field. 
+  - Seller should be able to set decription of the item. Description is a required field. 
+  - Seller should be able to add tags to item. 
+  - Seller should be able to specify materials used in it's product. 
+- Inventory and pricing:
+  - Seller should be able to set price of each item. This is a required field.
+  - Seller should be able to set Quantiry of each item. This is a required field. 
+
+
+
+
+     
+
+
+
+
 
 
 
