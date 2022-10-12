@@ -59,6 +59,20 @@ There will be one video per listing.
    * When I click on the star rating, there's a modal popup form to Leave a review. Textbox requires at least 5 words. Add a photo is optional
 *After filling in the review form and click Post Your Review and get redirected to either home page or the product page 
 
+### Update reviews
+* As a logged in user, when I go to profile dropdown and click on Purchase and Reviews, I will be redirected to purchases page where I can see all of my purchases and reviews.
+  
+   * Scroll down I'll see Update Your Review Button
+   * When I click on Update Your Review Button, the same modal "leave a review" form should pop up with pre-populated fields where I can edit my reviews.
+* After I update my review and click Update, I should be redirected to either home page or product page.
+
+
+### Delete reviews
+* As a logged in user, when I go to profile dropdown and click on Purchase and Reviews, I will be redirected to purchases page where I can see all of my purchases and reviews.
+  
+   * Scroll down I'll see Delete Your Review Button
+   * When I click on Delete Your Review Button, I should be redirected to either home page or product page. The review should no longer exists
+
 ## Shopping Cart
 
 ### As a customer, the shopping cart should be a location that I can see the items that I wish to purchase and make changes to those items.
