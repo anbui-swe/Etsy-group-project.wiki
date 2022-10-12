@@ -1,17 +1,17 @@
 ## Product Listings
 ### Adding a product
-As a seller I should be able to add a new product to my store so that I can start selling the product on Eatsy and earn money. 
+As a seller I should be able to add a new product to my store so that I can start selling the product on Eatsy and earn money.
 Acceptance criteria:
 Adding a product is a multistep process. Step 1 and step 2 are for defining a shop and are only applicable if this is first time a product is being listed and seller does not have a shop yet. 
 #### Step 1 (Shop preferences):
-As a seller I shouuld be able to set my shop preferences so that I can customize my shop.
+As a seller I should be able to set my shop preferences so that I can customize my shop.
 Acceptance criteria:
 - Shop language:  Seller should be able to set shop's language. This is a drop down with list of languages. This will set shop's default language.
 - Shop country:   Seller should be able to select shop's country. This is a drop down list of countries. 
 - Shop currency:  Seller should be able to select currency for their shop. This is a drop down list of different currencies.
 #### Step 2 (Name your shop):
 As a seller I should be able to name my shop. 
-Acceptance cirteria: 
+Acceptance criteria: 
 - Name can be between 4-20 characters.
 - Name should be without any special characters, spaces or accented letters.   
 #### step 3 (stock your shop):
@@ -44,12 +44,12 @@ This page will have different sections.
   - Seller should be able to set theme for it's item. This should also be a drop down list. 
   - Seller should be able to set renewal options. This should be a radio button with options Automatic or Manual. This should be a required field. 
   - Seller should be able to set type of the item. This should be a radio button with options physical or digital. This should be a required field. 
-  - Seller should be able to set decription of the item. Description is a required field. 
+  - Seller should be able to set description of the item. Description is a required field. 
   - Seller should be able to add tags to item. 
   - Seller should be able to specify materials used in it's product. 
 - Inventory and pricing:
   - Seller should be able to set price of each item. This is a required field.
-  - Seller should be able to set Quantiry of each item. This is a required field. 
+  - Seller should be able to set Quantity of each item. This is a required field. 
 
 
 
