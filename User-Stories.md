@@ -1,22 +1,4 @@
-## Shop Management
-
-## Setup Shop - Shop preferences:
-As a seller I should be able to set my shop preferences so that I can customize my shop.
-
-### Acceptance criteria:
-Setting up shop is two step process. Step 1 would allow setting up shop preferences. In step 1 sellet can 
-- Shop language:  Seller should be able to set shop's language. This is a drop down with list of languages. This will set shop's default language.
-- Shop country:   Seller should be able to select shop's country. This is a drop down list of countries. 
-- Shop currency:  Seller should be able to select currency for their shop. This is a drop down list of different currencies.
-
-## Setup Shop - Name:
-As a seller I should be able to name my shop so that buyers can identify my shop by name. 
-### Acceptance criteria: 
-Setting up shop is two step process. This is step 2 of setting up shop. 
-- Name can be between 4-20 characters.
-- Name should be without any special characters, spaces or accented letters.   
-
-## Stock shop - List products:
+## List products:
 As a seller I should be able to see all my listings/products so that I can manage my inventory . 
 
 ### Acceptance criteria:
@@ -27,7 +9,7 @@ As a seller I should be able to see all my listings/products so that I can manag
 - First grid block will show "Add Listing" button/link
 - Other cards will show existing items. Single card will show product thumbnail and option to copy or delete. 
 
-## Stock Shop - Add Item
+## Add Item
 As a seller I should be able to add more items so that I can grow my shop. 
 
 ### Acceptance criteria: 
@@ -39,36 +21,14 @@ This page will have different sections.
   - Seller should be able to adjust thumbnail by clicking plus or minus button on it. 
 - Listing details:
   - Seller should be able to set title of the item. This should be a required filed. 
-  - Seller can set who made it? what is it> and when did you make it detail? It should be dropdown list. 
-  - Seller should be able to add material, primary color, secondary color for the item. These field should also be drop down lists. 
-  - Seller should be able to add length and set it's unit from a drop down list. 
-  - Seller should be able to add width and set it's unit from a drop down list. 
-  - Seller can set yes or no values for recycled. 
-  - Seller should be able to set yes or no for sealable. 
-  - Seller should be able to set theme for it's item. This should also be a drop down list. 
-  - Seller should be able to set renewal options. This should be a radio button with options Automatic or Manual. This should be a required field. 
-  - Seller should be able to set type of the item. This should be a radio button with options physical or digital. This should be a required field. 
   - Seller should be able to set description of the item. Description is a required field. 
-  - Seller should be able to add tags to item. 
-  - Seller should be able to specify materials used in it's product. 
-- Inventory and pricing:
+ - Inventory and pricing:
   - Seller should be able to set price of each item. This is a required field.
-  - Seller should be able to set Quantity of each item. This is a required field. 
-
-## Update shop - preferences:
-As a seller I should be able to update my shop's preferences. 
+ 
+## Update Item details:
+As a seller I should be able to update any item. 
 #### Acceptance criteria
-Seller should be able to update shop language, country and currency. The interface is same as setup shop preferences page. 
-
-## Update shop - Name:
-As a seller I should be able to update my shop's name. 
-#### Acceptance criteria
-Seller should be able to update shop's name. The interface and steps for this would be same as setup shop name story. 
-
-## Update shop - Item details:
-As a seller I should be able to update any item in my shop. 
-#### Acceptance criteria
-Seller should be able to update detail of item. The interface would be same as stock shop add item story. 
+Seller should be able to update detail of item. The interface would be same as the add item story. 
 
 ## delete item: 
 As a seller I should be able to delete an item so that I can remove items from listing. 
