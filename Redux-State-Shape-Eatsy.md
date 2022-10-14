@@ -1,20 +1,14 @@
-{
-  session: {
-    user:{
-      id,
-      firstName,
-      lastName,
-      email,
-      memberSince,
-      token,
-    }
-  },
-  myshop :{
-     items:{
-          images:{
-          }
-          tags:{
-          }            
-     }     
-  }
+Session:{
+ user:{ 
  }
+ shoppingcart:{
+ }
+}
+Items:{
+ comments:{ 
+ }
+}
+userStore:{
+ items:{
+ }           
+}
