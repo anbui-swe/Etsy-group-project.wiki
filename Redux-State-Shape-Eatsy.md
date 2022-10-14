@@ -1,3 +1,4 @@
+```
 Session:{
  user:{ 
  }
@@ -12,3 +13,5 @@ userStore:{
  items:{
  }           
 }
+
+```
