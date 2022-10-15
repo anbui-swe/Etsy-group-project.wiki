@@ -14,6 +14,7 @@
 
 ## Reviews
 - Logged in users that have "purchased" an item can leave a review on that item.
+- All users can see reviews left on items.
 - Logged in users that have left a review can edit or delete that review.
 
 ## Shopping Cart
