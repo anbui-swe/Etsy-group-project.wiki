@@ -1,17 +1,18 @@
 ```
 session:{
- user:{ 
+  user:{ 
      email:"demo@aa.io"
      id:1
      username:"Demo"
    }
- shoppingcart:{[
+  shoppingcart:{[
       0:{
-        id:1, item:{},quantity;1,user:{}
+            id:1, item:{},quantity;1,user:{}
       }
    ]}
- purchases:[{...},{...}]
+  purchases:[{...},{...}]
 }
+
 
 items:{
   1:{
@@ -22,9 +23,9 @@ items:{
       title:"Gummies of real things"
       images:[{id:1 ,image_url:'https'},{...},{...},{...}]
       owner:{
-         email:"demo@aa.io"
-         id:1
-         username:"Demo"
+                email:"demo@aa.io"
+                id:1
+                username:"Demo"
         }
       reviews:[{
                 0:{ 
