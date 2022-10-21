@@ -1,9 +1,5 @@
 # Etsy Clone
 
-## Database Schema Design
-
-![eatsy-database-schema]()
-
 ## API Documentation
 
 ## USER AUTHENTICATION/AUTHORIZATION
